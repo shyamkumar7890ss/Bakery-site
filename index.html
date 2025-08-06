@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Community Bakery</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-pVpj6nRmsQ4xrKJdqozHYf93C5uOojb7r9EN0Cz0tZ6sM0JPks4g3cY+YwqQ7NE5sUQDO7XK4g0kq+V0N6R9vQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+  <!-- SINGLE Top Navbar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="logo">Raja Bakery</div>
+      <div class="nav-toggle"><i class="fas fa-bars"></i></div>
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#proceeds">Impact</a></li>
+        <li><a href="#delivery">Delivery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-left" data-aos="fade-right">
+      <h5>NON-PROFIT BAKERY</h5>
+      <h1>Our Bake Sale is Helping the Community</h1>
+      <p>Every loaf sold supports a good cause. Handcrafted with love, our goods warm both hearts and homes.</p>
+      <a href="order.html" class="btn">Order Now</a>
+    </div>
+    <div class="hero-right" data-aos="fade-left">
+      <img src="image-removebg-preview.png" alt="Bakery Items">
+    </div>
+  </section>
+
+  <section class="section title-center" data-aos="fade-up">
+    <h2>Freshly Baked Goods</h2>
+  </section>
+  <section class="products" id="products">
+    <div class="product" data-aos="fade-up">
+      <img src="breads.png" alt="Bread" />
+      <h4>Artisan Bread</h4>
+      <p>Classic sourdough loaf.</p>
+    </div>
+    <div class="product" data-aos="fade-up" data-aos-delay="100">
+      <img src="cupcakes.png" alt="Cupcakes" />
+      <h4>Assorted Cupcakes</h4>
+      <p>Mixed flavors for everyone.</p>
+    </div>
+    <div class="product" data-aos="fade-up" data-aos-delay="200">
+      <img src="cook.png" alt="Cookies" />
+      <h4>Chocolate Chip Cookies</h4>
+      <p>Chewy and packed with chocolate.</p>
+    </div>
+  </section>
+
+  <section class="proceeds" id="proceeds">
+    <div class="proceeds-left" data-aos="fade-right">
+      <h2>100% of the proceeds go to:</h2>
+    </div>
+    <div class="proceeds-right" data-aos="fade-left">
+      <p>🥖 Local Food Shelters</p>
+      <p>🎓 School Lunch Programs</p>
+      <p>🏡 Homeless Housing Initiatives</p>
+    </div>
+  </section>
+
+  <section class="delivery" id="delivery">
+    <div class="delivery-left" data-aos="zoom-in-right">
+      <img src="ku.png" alt="Delivery Rider" />
+
+    </div>
+    <div class="delivery-right" data-aos="zoom-in-left" >
+      <h2>We Deliver to Your Doorstep</h2>
+      <p>Get your favorite treats without leaving home. Fast, fresh, and reliable delivery straight to your kitchen.</p>
+      <a href="order.html" class="btn">Get Delivery</a>
+    </div>
+  </section>
+
+  <section class="newsletter" data-aos="fade-up">
+    <h2>Subscribe to Our Sweet News</h2>
+    <p>Be the first to know about our latest baked goodies and discounts.</p>
+    <form action="https://formspree.io/f/xeozrdov"
+  method="POST" >
+  <input type="email" name="email" placeholder="Enter your email" required />
+  <button type="submit" class="btn">Subscribe</button>
+</form>
+
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="contact-left" data-aos="fade-right">
+      <h2>Contact Us</h2>
+    </div>
+    <div class="contact-right" data-aos="fade-left">
+      <p>📞 Phone: +91 98765 43210</p>
+      <p>✉️ Email: bakerRaja@communityBakery.org</p>
+      <p>📍 Address: 1/90 Sunway Lane, Chennai City, Tamil Nadu , India</p>
+    </div>
+  </section>
+
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 800, once: true });
+  </script>
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const navLinks = document.querySelector('.nav-links');
+
+    toggle.addEventListener('click', () => {
+      navLinks.classList.toggle('show');
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Place Order - Raja Bakery</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Fonts and Styles -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+    body {
+  font-family: 'Open Sans', sans-serif;
+  background-color: #fff8e7; /* Cream background */
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  background-color: #ffcc70;
+  padding: 15px 20px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: #7b2c0d; /* Warm brown */
+}
+
+.nav-links {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  font-weight: 600;
+  color: #7b2c0d;
+}
+
+.order-page {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.order-page h2 {
+  font-family: 'Playfair Display', serif;
+  color: #7b2c0d;
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.order-page p {
+  font-size: 18px;
+  margin-bottom: 30px;
+  color: #555;
+}
+
+.order-form {
+  max-width: 500px;
+  margin: 0 auto;
+  background-color: #fffaf0;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.08);
+}
+
+.form-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #7b2c0d;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.btn {
+  background-color: #ff8a00;
+  color: #fff;
+  font-size: 18px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #e07c00;
+}
+
+</style>
+
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-container">
+      <h1 class="logo">Order From Raja Bakery</h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="order-page">
+    <h2>Place Your Order</h2>
+    <p>Please fill out the form below to order your favorite baked goods.</p>
+
+    <form class="order-form" action="https://formcarry.com/s/4dpoD_Bpy7X"
+  method="POST"
+  enctype="multipart/form-data" >
+      <div class="form-group">
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" required />
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" required />
+      </div>
+
+      <div class="form-group">
+        <label for="product">Select Product:</label>
+        <select id="product" name="product" required>
+          <option value="">-- Choose an item --</option>
+          <option value="bread">Artisan Bread</option>
+          <option value="cupcakes">Assorted Cupcakes</option>
+          <option value="cookies">Chocolate Chip Cookies</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="quantity">Quantity:</label>
+        <input type="number" id="quantity" name="quantity" min="1" max="10" required />
+      </div>
+
+      <div class="form-group">
+        <label for="address">Delivery Address:</label>
+        <textarea id="address" name="address" rows="3" required></textarea>
+      </div>
+
+      <button type="submit" class="btn">Place Order</button>
+    </form>
+  </section>
+</body>
+</html>
